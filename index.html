@@ -2747,8 +2747,12 @@ window.tildastatscroll='yes';setTimeout(function(){(function(d,w,k,o,g) {var n=d
      #0d0c0b}
  #sndw2-hero .ny-hero>*{position:static!important;inset:auto!important;transform:none;width:auto}
  #sndw2-hero .ny-hero>.sandow-kettlebell-addon{position:absolute!important;display:block!important;width:var(--sk-width,0px)!important;left:var(--sk-left,0px)!important;top:var(--sk-top,0px)!important;transform:rotate(var(--sk-angle,8deg))!important}
- #sndw2-hero .ny-hub{margin:0 auto 10px;height:42px;padding:0 24px;width:auto;font-size:15px;order:1}
+ #sndw2-hero .ny-hub{margin:0 0 8px 14px;height:34px;padding:0 16px;width:auto;font-size:12px;order:1;align-self:flex-start;animation:nyHubPulseMobile 3.2s ease-in-out infinite}
  #sndw2-hero .ny-hub::before,#sndw2-hero .ny-hub::after{display:none}
+ @keyframes nyHubPulseMobile{
+  0%,100%{box-shadow:0 0 0 1px rgba(233,199,126,.22),0 0 6px rgba(233,199,126,.20),inset 0 0 6px rgba(233,199,126,.10)}
+  50%{box-shadow:0 0 0 1px rgba(233,199,126,.55),0 0 18px rgba(233,199,126,.48),inset 0 0 10px rgba(233,199,126,.20)}
+ }
  #sndw2-hero .ny-kicker{order:2;top:auto;width:100%}
  #sndw2-hero .ny-kicker-label{width:74%;font-size:11px;letter-spacing:.3em;text-indent:.3em;gap:10px}
  #sndw2-hero .ny-kicker-text{margin-top:8px;max-width:94%;font-size:12px;line-height:1.25;white-space:nowrap}
