@@ -1,0 +1,306 @@
+/* ==========================================================================
+   РќРѕРІРѕРіРѕРґРЅРёР№ РїРµСЂРІС‹Р№ СЌРєСЂР°РЅ V17 вЂ” В«РџРѕРґР°СЂРєРё РѕС‚ РЎР°РЅС‚Р° Р¤РёС‚РЅРµСЃВ»
+   --------------------------------------------------------------------------
+   Р’СЃРµ РїСЂР°РІРёР»Р° РёР·РѕР»РёСЂРѕРІР°РЅС‹ РїСЂРµС„РёРєСЃРѕРј .sdv17. РќРё РѕРґРЅРѕРіРѕ РіР»РѕР±Р°Р»СЊРЅРѕРіРѕ РїСЂР°РІРёР»Р°
+   (body, *, html) вЂ” РёРЅР°С‡Рµ РїРѕРµРґРµС‚ РІРµСЃСЊ РѕСЃС‚Р°Р»СЊРЅРѕР№ СЃР°Р№С‚.
+   РљРѕРѕСЂРґРёРЅР°С‚С‹ РІР·СЏС‚С‹ РёР· СѓС‚РІРµСЂР¶РґС‘РЅРЅРѕРіРѕ СЌС‚Р°Р»РѕРЅР° hero-reference.html Рё Р·Р°РґР°РЅС‹ РІ
+   РїСЂРѕС†РµРЅС‚Р°С… РѕС‚ С…РѕР»СЃС‚Р° 941Г—1671, РїРѕСЌС‚РѕРјСѓ РѕРґРёРЅР°РєРѕРІРѕ СЂР°Р±РѕС‚Р°СЋС‚ РЅР° Р»СЋР±РѕР№ С€РёСЂРёРЅРµ.
+   ========================================================================== */
+
+.sdv17 {
+  position: relative;
+  display: block;
+  background: #0a0909;
+  /* Р­С‚Р°Р»РѕРЅ вЂ” РїРѕСЂС‚СЂРµС‚РЅС‹Р№ С…РѕР»СЃС‚ 941Г—1671. РќР° С€РёСЂРѕРєРѕРј СЌРєСЂР°РЅРµ РєР°СЂС‚РёРЅРєСѓ РЅРµ
+     СЂР°СЃС‚СЏРіРёРІР°РµРј: РєРѕР»РѕРЅРєР° С†РµРЅС‚СЂРёСЂСѓРµС‚СЃСЏ, РїРѕР»СЏ РѕСЃС‚Р°СЋС‚СЃСЏ С„РѕРЅРѕРј СЃР°Р№С‚Р°. */
+  container-type: inline-size;
+}
+
+/* Шапка сайта на первом экране уступает место шапке, которая нарисована на
+   утверждённом макете: иначе вверху оказываются два логотипа и два меню.
+   Как только первый экран прокручен — шапка возвращается. */
+.sdv17-nav-yield {
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.25s ease;
+}
+
+.sdv17__stage {
+  position: relative;
+  width: min(100%, 650px);
+  margin-inline: auto;
+  aspect-ratio: 941 / 1671;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* ---------- СѓС‚РІРµСЂР¶РґС‘РЅРЅС‹Р№ РјР°РєРµС‚ ---------- */
+.sdv17__art {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.sdv17__stage > *:not(.sdv17__art) {
+  position: absolute;
+}
+
+/* ---------- РЅРµРІРёРґРёРјС‹Рµ Р·РѕРЅС‹ РЅР°Р¶Р°С‚РёСЏ ---------- */
+.sdv17__hot {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 12px;
+  -webkit-tap-highlight-color: transparent;
+}
+.sdv17__hot:focus-visible {
+  outline: 2px solid #eac57c;
+  outline-offset: 2px;
+}
+
+.sdv17__hot--hub { left: 7.4%; top: 6.7%; width: 40%; height: 4.2%; }
+.sdv17__hot--menu { left: 79%; top: 3.5%; width: 13%; height: 5.6%; }
+.sdv17__hot--tg { left: 8%; top: 28.5%; width: 34%; height: 4.4%; }
+.sdv17__hot--max { left: 57%; top: 28.5%; width: 34%; height: 4.4%; }
+.sdv17__hot--bag { left: 12%; top: 49.8%; width: 28%; height: 12%; }
+.sdv17__hot--gift1 { left: 4.3%; top: 63.6%; width: 29%; height: 21.5%; border-radius: 16px; }
+.sdv17__hot--gift2 { left: 35.6%; top: 63.6%; width: 29%; height: 21.5%; border-radius: 16px; }
+.sdv17__hot--gift3 { left: 66.5%; top: 63.6%; width: 29%; height: 21.5%; border-radius: 16px; }
+.sdv17__hot--next { left: 46%; top: 91%; width: 8%; height: 3%; }
+
+/* РјСЏРіРєРѕРµ РґС‹С…Р°РЅРёРµ РєРЅРѕРїРєРё В«РўСЂРµРЅРµСЂСЃРєРёР№ С…Р°Р±В» вЂ” РєР°Рє РІ СЌС‚Р°Р»РѕРЅРµ */
+.sdv17__hot--hub { animation: sdv17Pulse 3.8s ease-in-out infinite; }
+@keyframes sdv17Pulse { 50% { box-shadow: 0 0 12px 1px #e8b65b55; } }
+
+/* ---------- РјРµС€РѕРє: canvas Р·Р°РјРµРЅСЏРµС‚ С‚РѕР»СЊРєРѕ РѕР±Р»Р°СЃС‚СЊ РјРµС€РєР° ---------- */
+.sdv17__bag {
+  left: 9.564%;
+  top: 48.474%;
+  width: 31.35%;
+  height: 13.764%;
+  z-index: 3;
+  pointer-events: none;
+  overflow: visible;
+}
+.sdv17__bag canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ---------- СЃС‡С‘С‚С‡РёРє ---------- */
+.sdv17__count {
+  left: 45.7%;
+  top: 54.9%;
+  width: 15.6%;
+  height: 5.4%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 4;
+  pointer-events: none;
+  font-size: 11.2cqw;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.58cqw;
+  font-variant-numeric: tabular-nums;
+  background-image: linear-gradient(#fff0c4, #d99a3f);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+.sdv17__count.is-bump { animation: sdv17Bump 0.32s ease; }
+
+/* Цифра и слово нарисованы на макете этим же шрифтом — держим то же самое,
+   иначе цифры встают шире и «плывут» относительно макета. */
+.sdv17__count, .sdv17__word { font-family: Arial, Helvetica, sans-serif; }
+@keyframes sdv17Bump { 50% { transform: scale(1.08); } }
+
+/* СЃР»РѕРІРѕ В«РїРѕРґР°СЂРєРѕРІВ» СЃС‚РѕРёС‚ РѕС‚РґРµР»СЊРЅРѕ Рё СЃРїСЂР°РІР° РѕС‚ С†РёС„СЂС‹, РєР°Рє РІ РјР°РєРµС‚Рµ */
+.sdv17__word {
+  left: 62.1%;
+  top: 55.65%;
+  margin: 0;
+  z-index: 4;
+  pointer-events: none;
+  font-size: 4.15cqw;
+  line-height: 1.15;
+  font-weight: 400;
+  color: #f5f4f2;
+  white-space: nowrap;
+}
+
+/* С‡РµСЃС‚РЅРѕРµ СЃРѕСЃС‚РѕСЏРЅРёРµ В«РїРѕРґР°СЂРєРё Р·Р°РєРѕРЅС‡РёР»РёСЃСЊВ» */
+.sdv17__count.is-empty {
+  font-size: 4.6cqw;
+  letter-spacing: 0;
+}
+
+/* ---------- РїРѕРґСЃРєР°Р·РєР° ---------- */
+.sdv17__hint {
+  left: 6%;
+  top: 3.2%;
+  width: 88%;
+  min-height: 3.7%;
+  z-index: 5;
+  margin: 0;
+  padding: 1.2cqw 1.8cqw;
+  border-radius: 999px;
+  background: linear-gradient(90deg, rgba(19, 14, 10, 0.92), rgba(19, 14, 10, 0.55));
+  color: #f0ddba;
+  font-size: 2.35cqw;
+  line-height: 1.15;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+  pointer-events: none;
+}
+.sdv17__hint.is-shown { opacity: 1; transform: translateY(0); }
+
+/* РїРѕРґСЃРІРµС‚РєР° РЅРµР·Р°РїРѕР»РЅРµРЅРЅРѕРіРѕ РїРѕР»СЏ вЂ” Р±РµР· Р»РёС€РЅРёС… СЂР°РјРѕРє */
+.sdv17__field-flash { animation: sdv17FieldFlash 0.9s ease; }
+@keyframes sdv17FieldFlash {
+  0% { background-color: rgba(232, 195, 121, 0.15); }
+  100% { background-color: transparent; }
+}
+
+/* ---------- РЅР°СЃС‚РѕСЏС‰Р°СЏ С„РѕСЂРјР° Tilda РІРЅСѓС‚СЂРё РїРµСЂРІРѕРіРѕ СЌРєСЂР°РЅР° ----------
+   Р¤РѕСЂРјСѓ РќР• РїРµСЂРµСЃРѕР±РёСЂР°РµРј: РїРµСЂРµРЅРѕСЃРёРј Р¶РёРІРѕР№ DOM-СѓР·РµР» rec2478331411, РїРѕСЌС‚РѕРјСѓ
+   РјР°СЃРєР° С‚РµР»РµС„РѕРЅР°, РІР°Р»РёРґР°С†РёСЏ, РѕС‚РїСЂР°РІРєР° РІ CRM Рё СЃРѕР±С‹С‚РёСЏ Р°РЅР°Р»РёС‚РёРєРё СЂР°Р±РѕС‚Р°СЋС‚
+   Р±РµР· РёР·РјРµРЅРµРЅРёР№. Р—РґРµСЃСЊ С‚РѕР»СЊРєРѕ СЂР°СЃРєР»Р°РґС‹РІР°РµРј РµС‘ РїРѕР»СЏ РїРѕ РєРѕРѕСЂРґРёРЅР°С‚Р°Рј РјР°РєРµС‚Р°. */
+.sdv17__formslot {
+  inset: 0;
+  pointer-events: none;
+}
+.sdv17__formslot #rec2478331411 {
+  position: absolute;
+  inset: 0;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: none !important;
+  min-height: 0 !important;
+}
+.sdv17__formslot #rec2478331411 * { pointer-events: auto; }
+/* У формы Тильды своя тёмная подложка и свой слой — на макете их быть не
+   должно: поля лягут прямо на утверждённую графику. */
+/* Подпись про согласие уже нарисована на макете. Текст оставляем в разметке
+   для чтения с экрана, но не показываем второй раз поверх картинки. */
+.sdv17__formslot #rec2478331411 .t-checkbox__control > span {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  overflow: hidden !important;
+  clip-path: inset(50%) !important;
+  white-space: nowrap !important;
+}
+
+.sdv17__formslot #rec2478331411 .t-input-phonemask__wrap {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+.sdv17__formslot #rec2478331411 form,
+.sdv17__formslot #rec2478331411 .t-form__inputsbox {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  z-index: auto !important;
+}
+.sdv17__formslot #rec2478331411 .t678,
+.sdv17__formslot #rec2478331411 .t-container,
+.sdv17__formslot #rec2478331411 .t-col,
+.sdv17__formslot #rec2478331411 .t-form { position: static !important; margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; }
+.sdv17__formslot #rec2478331411 .t-form__inputsbox { display: contents !important; }
+.sdv17__formslot #rec2478331411 .t-input-group { margin: 0 !important; padding: 0 !important; }
+.sdv17__formslot #rec2478331411 .t-input-block { height: 100% !important; }
+
+.sdv17__formslot #rec2478331411 .t-input-group_nm { position: absolute !important; left: 17.5% !important; top: 36.55% !important; width: 73% !important; height: 3.1% !important; }
+.sdv17__formslot #rec2478331411 .t-input-group_ph { position: absolute !important; left: 17.5% !important; top: 41.3% !important; width: 73% !important; height: 3.1% !important; }
+.sdv17__formslot #rec2478331411 .t-input-group_cb { position: absolute !important; left: 15.6% !important; top: 46.4% !important; width: 70% !important; }
+
+/* РџРѕР»СЏ РїСЂРѕР·СЂР°С‡РЅС‹Рµ: РїРѕРґР»РѕР¶РєР° Рё РїРѕРґРїРёСЃРё СѓР¶Рµ РЅР°СЂРёСЃРѕРІР°РЅС‹ РЅР° СѓС‚РІРµСЂР¶РґС‘РЅРЅРѕРј РјР°РєРµС‚Рµ.
+   РљР°Рє С‚РѕР»СЊРєРѕ С‡РµР»РѕРІРµРє РЅР°С‡РёРЅР°РµС‚ РїРµС‡Р°С‚Р°С‚СЊ вЂ” РІРєР»СЋС‡Р°РµС‚СЃСЏ С‚С‘РјРЅР°СЏ РїРѕРґР»РѕР¶РєР°, С‡С‚РѕР±С‹
+   РІРІРµРґС‘РЅРЅС‹Р№ С‚РµРєСЃС‚ С‡РёС‚Р°Р»СЃСЏ РЅР° Р»СЋР±РѕРј С„РѕРЅРµ. */
+.sdv17__formslot #rec2478331411 .t-input {
+  height: 100% !important;
+  width: 100% !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: transparent !important;
+  color: #f4f0ea !important;
+  font-size: 2.9cqw !important;
+  padding: 0 2cqw !important;
+  outline: none !important;
+  box-shadow: none !important;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.sdv17__formslot #rec2478331411 .t-input::placeholder { color: transparent !important; }
+.sdv17__formslot #rec2478331411 .t-input:focus { box-shadow: inset 0 -1px #eac57c !important; }
+.sdv17__formslot #rec2478331411 .t-input:not(:placeholder-shown) { background: #202020 !important; }
+.sdv17__formslot #rec2478331411 .t-input-phonemask__select { display: none !important; }
+
+/* РєРЅРѕРїРєСѓ РѕС‚РїСЂР°РІРєРё РїСЂСЏС‡РµРј: РІ СѓС‚РІРµСЂР¶РґС‘РЅРЅРѕРј РјР°РєРµС‚Рµ РѕС‚РїСЂР°РІР»СЏРµС‚ РєР°СЂС‚РѕС‡РєР° РїРѕРґР°СЂРєР° */
+.sdv17__formslot #rec2478331411 .t-form__submit { display: none !important; }
+
+.sdv17__formslot #rec2478331411 .t-checkbox { display: none !important; }
+.sdv17__formslot #rec2478331411 .t-checkbox__control {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2cqw;
+  font-size: 2.1cqw;
+  line-height: 1.25;
+  color: #cfc7b9;
+}
+.sdv17__formslot #rec2478331411 .t-checkbox__indicator {
+  position: relative !important;
+  flex: 0 0 auto;
+  width: 3.6cqw;
+  height: 3.6cqw;
+  margin-top: 0.2cqw;
+  border: 1px solid #e8c379;
+  border-radius: 3px;
+  background: transparent;
+}
+.sdv17__formslot #rec2478331411 .t-checkbox:checked + .t-checkbox__indicator { background: #e8c379; }
+.sdv17__formslot #rec2478331411 .t-checkbox:checked + .t-checkbox__indicator::after {
+  content: 'вњ“';
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 2.8cqw;
+  color: #16100a;
+}
+.sdv17__formslot #rec2478331411 .t-checkbox:focus-visible + .t-checkbox__indicator { box-shadow: 0 0 5px #eac57c; }
+.sdv17__formslot #rec2478331411 .t-checkbox__control a { color: #e9c77e; text-decoration: underline; }
+
+/* СЃРѕРѕР±С‰РµРЅРёСЏ РїСЂРѕРІРµСЂРєРё Tilda РЅРµ РґРѕР»Р¶РЅС‹ Р·Р°РєСЂС‹РІР°С‚СЊ РјР°РєРµС‚ */
+.sdv17__formslot #rec2478331411 .t-form__errorbox-wrapper,
+.sdv17__formslot #rec2478331411 .t-form__errorbox-middle,
+.sdv17__formslot #rec2478331411 .js-successbox {
+  position: absolute !important;
+  left: 8% !important;
+  right: 8% !important;
+  top: 50% !important;
+  margin: 0 !important;
+  font-size: 2.4cqw;
+  text-align: center;
+  z-index: 20;
+}
+
+/* ---------- СѓРІР°Р¶РµРЅРёРµ Рє prefers-reduced-motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .sdv17__hot--hub { animation: none; }
+  .sdv17__hint { transition: none; }
+  .sdv17__count.is-bump { animation: none; }
+  .sdv17__field-flash { animation: none; }
+}
